@@ -1,6 +1,8 @@
 # CampusLedger | Student Database Management System
 Devyanshi Sharma · CSE 16 · 2500320100448
 
+**[Live Demo – CampusLedger](https://devyanshi-campusledger.vercel.app/)**
+
 Filter by semester, then sort by **Lowest attendance** to find students who need support.
 
 ## Classroom demo
