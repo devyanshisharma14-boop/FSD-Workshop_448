@@ -1,6 +1,8 @@
 # Cedar HRMS
 Devyanshi Sharma · CSE 16 · 2500320100448
 
+**[Live Demo – Cedar HRMS](https://devyanshi-cedar-hrms.vercel.app/)**
+
 Choose **Admin** to compare present and absent staff by department.
 
 ## Quick demonstration on Windows
